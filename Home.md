@@ -16,6 +16,6 @@
 # Hardware
 # Case
 # Codigo de Luces
-El código de luces es el siguiente
+El código de luces consta de las siguientes estapas: Inicio del sistema, Funcionamiento normal, Inhibición, Detección y Reajiste de Wifi.
 ### Inicio de sistema
-
+Al conectar el dispositivo a la energía este
