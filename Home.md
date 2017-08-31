@@ -26,3 +26,9 @@ Durante el funcionamiento la luz Azul/Rojo parpadea cada 1 (s) indicando que est
 
 ## Detección 
 Al detectar un sismo una la luz Azul parpadea durante el tiempo de inhibición entre muestra, en este caso es de 1(s), la luz de funcionamiento se apaga. Pasada la inhibición la luz verde parpaea cada 0.5(s) durante 7 minutos indicando que hubo detección y la luz Azul/Rojo vuelve a parpadear durante 1(s).
+
+## Inhibición
+Cuando el dispositivo ihnibe los avisos al servidor este enciende la luz Azul y Verde intercalado cada 0.5(s) y la luz Azul/Rojo se apaga.
+
+## Reajuste de Wifi
+Cuando se entre en este modo,la luz Azul/Roja queda encendida todo el tiempo y la luz Verde con la Azul se encienden y bajan su intensidad cada 1 (s) durante 5(s) hasta quedar levemente encendida. Al volver a configurar el Wifi, vuelve al Inicio del sistema.
