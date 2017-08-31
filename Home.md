@@ -31,4 +31,4 @@ Al detectar un sismo una la luz Azul parpadea durante el tiempo de inhibición e
 Cuando el dispositivo ihnibe los avisos al servidor este enciende la luz Azul y Verde intercalado cada 0.5(s) y la luz Azul/Rojo se apaga.
 
 ## Reajuste de Wifi
-Cuando se entre en este modo,la luz Azul/Roja queda encendida todo el tiempo y la luz Verde con la Azul se encienden y bajan su intensidad cada 1 (s) durante 5(s) hasta quedar levemente encendida. Al volver a configurar el Wifi, vuelve al Inicio del sistema.
+Cuando se entre en este modo,la luz Azul/Roja queda encendida todo el tiempo y la luz Verde con la Azul se encienden y bajan su intensidad cada 1 (s) durante 5(s) hasta apagarse completamente. Finalmente se encienden todas las luces indicando que esta listo para configurar el Wifi. Luego de configurado el Wifi comienza el Inicio del sistema.
