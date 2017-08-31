@@ -17,5 +17,9 @@
 # Case
 # Codigo de Luces
 El código de luces consta de las siguientes estapas: Inicio del sistema, Funcionamiento normal, Inhibición, Detección y Reajuste de Wifi. El dispositivo cuenta con 3 luces frontales: Azul, Verde y Azul/Rojo (dependiendo del dispositivo). Como muestra la figura.
+
 ### Inicio de sistema
-Al conectar el dispositivo a la energía se enciende la luz Azul/Rojo durante 2 (s) para ir a la estapa Reajuste de Wifi.
+Al conectar el dispositivo a la energía se enciende la luz Azul/Rojo durante 3(s) para pasa a la estapa Reajuste de Wifi. Si no se pasa al Reajuste de Wifi. Luego se encienden las tres luces (Azul,Verde y Azul/Rojo) por cada una de las configuraciones del dispositivo y se apagan durante 0.5(s) entre cada configuración. Si todas las luces se quedan encendidas sin parpadeo quiere decir que el dispositivo se quedo estancado en una configuración y el sensor debe desconectarse de la energía. Son 3 configuraciones por lo tanto son 3 parpadeos de 0.5 (s). Finalmente se enciende la luz verde, la azul y la Azul/Roja consecutivamente y se termina el inicio del sistema pasando al Funcionamiento.
+
+## Funcionamiento
+Durante el funcionamiento la luz Azul/Rojo parpadea cada 1 (s) indicando que esta tomando muestras y conectado a la red Wifi.
