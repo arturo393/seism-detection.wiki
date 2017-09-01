@@ -23,16 +23,18 @@ Un resumen de los materiales para un dispositivo y su costo unitario.
 2. Acrílico traslucido amarillo 2 mm. 7 x 6 cm. app corte.- $ 2.000 ( incluye material)
 3. Pernos de 3 mm x 15 mm, 4 unidades. Pernos de 3 mm x 8 mm, 2 unidades.- $100
 4. Placa PBC 5 cm x 7 cm.- $400
-5. Placa de desarrollo NODEMCU.- 8.900
-6. Placa con acelerometro ADXL345.- $4.900
+5. Placa de desarrollo NODEMCU.- 8.990
+6. Placa con acelerometro ADXL345.- $4.990
 7. LED ultrabrillantes x 2.- 240
 8. Cable USB.- $2.000
 9. Cargador USB.- $2.000
 10.- Total.- 33.940
+
 Otros costos asociados en la construcción que hay que considerar que se utilizan para varios dispositivos.
 1. Cloroformo y pincel para sellar el acrílico.- $2.500 .
 2. Silicona para ajustar los pernos y conexiones.- $1.000
 3. Cinta doble contacto para pegar el dispositivo(opcional).- $3.000
+
 # Codigo de Luces
 El código de luces consta de las siguientes estapas: **Inicio del sistema**, **Funcionamiento normal**, **Inhibición**, **Detección** y **Reajuste de Wifi**. El dispositivo cuenta con 3 luces frontales: Azul, Verde y Azul/Rojo (dependiendo del dispositivo). Como muestra la figura.
 
