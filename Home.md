@@ -15,6 +15,21 @@
 ## Dispositivo
 # Hardware
 # Case
+Los materiales que se utilizan para la construcción son:
+
+# Costo
+Un resumen de los materiales para un dispositivo y su costo unitario.
+1. Acrílico Azul 3 mm. 14 x 7 cm corte y grabado.- $ 3.500 ( incluye material )
+2. Acrílico traslucido amarillo 2 mm. 7 x 6 cm. app corte.- $ 2.000 ( incluye material)
+3. Pernos de 3 mm x 15 mm, 4 unidades. Pernos de 3 mm x 8 mm, 2 unidades.- $100
+4. Placa PBC 5 cm x 7 cm.- $400
+5. Placa de desarrollo NODEMCU.- 8.900
+6. Placa con acelerometro ADXL345.- $4.900
+7. LED ultrabrillantes x 2.- 240
+8. Cable USB.- $2.000
+9. Cargador USB.- $2.000
+10.- Total.- 33.940
+
 # Codigo de Luces
 El código de luces consta de las siguientes estapas: **Inicio del sistema**, **Funcionamiento normal**, **Inhibición**, **Detección** y **Reajuste de Wifi**. El dispositivo cuenta con 3 luces frontales: Azul, Verde y Azul/Rojo (dependiendo del dispositivo). Como muestra la figura.
 
