@@ -33,13 +33,12 @@ Se utilizan parámetros fijos:
      RSLref = 300;  // 
      ZCref = 22;    // `  
 O bien parámetros móviles:
-     IQRref = max(300, (IQRmax - IQRmin) * Factor_IQR);
-     CAVref = max(500, (CAVmax - CAVmin) * Factor_CAV);
-     ZCref = float((ZCmax + ZCmin) / 2) - float((ZCmax - ZCmin) * Factor_ZC);
-     RSLref = max(155, (RSLmax - RSLmin) * Factor_RSL);
 
-#Funcionamiento 
-
+`IQRref = max(300, (IQRmax - IQRmin) * Factor_IQR);`
+`CAVref = max(500, (CAVmax - CAVmin) * Factor_CAV);`
+`ZCref = float((ZCmax + ZCmin) / 2) - float((ZCmax - ZCmin) * Factor_ZC);`
+`RSLref = max(155, (RSLmax - RSLmin) * Factor_RSL);`
+#Funcionamiento
 # Muestreo
 Se toman muestras a 100[Hz].
 Se utiliza un filtro pasa alto con frecuencia de corte en 2[Hz]. La libraría es [Filters](https://github.com/JonHub/Filters)
