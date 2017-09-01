@@ -29,7 +29,10 @@ Un resumen de los materiales para un dispositivo y su costo unitario.
 8. Cable USB.- $2.000
 9. Cargador USB.- $2.000
 10.- Total.- 33.940
-
+Otros costos asociados en la construcción que hay que considerar que se utilizan para varios dispositivos.
+1. Cloroformo y pincel para sellar el acrílico.- $2.500 .
+2. Silicona para ajustar los pernos y conexiones.- $1.000
+3. Cinta doble contacto para pegar el dispositivo(opcional).- $3.000
 # Codigo de Luces
 El código de luces consta de las siguientes estapas: **Inicio del sistema**, **Funcionamiento normal**, **Inhibición**, **Detección** y **Reajuste de Wifi**. El dispositivo cuenta con 3 luces frontales: Azul, Verde y Azul/Rojo (dependiendo del dispositivo). Como muestra la figura.
 
