@@ -9,6 +9,8 @@
 
 ## Algoritmo Central
 # Muestreo
+Se toman muestras a 100[Hz].
+Se utiliza un filtro pasa alto con frecuencia de corte en 2[Hz]. La libraría es 
 # Parametros
 # Restricciones
 
