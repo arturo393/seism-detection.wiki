@@ -34,10 +34,10 @@ Se utilizan parámetros fijos:
      ZCref = 22;    // `  
 O bien parámetros móviles:
 
-`IQRref = max(300, (IQRmax - IQRmin) * Factor_IQR);`
-`CAVref = max(500, (CAVmax - CAVmin) * Factor_CAV);`
-`ZCref = float((ZCmax + ZCmin) / 2) - float((ZCmax - ZCmin) * Factor_ZC);`
-`RSLref = max(155, (RSLmax - RSLmin) * Factor_RSL);`
+> IQRref = max(300, (IQRmax - IQRmin) * Factor_IQR);
+> CAVref = max(500, (CAVmax - CAVmin) * Factor_CAV);
+> ZCref = float((ZCmax + ZCmin) / 2) - float((ZCmax - ZCmin) * Factor_ZC);
+> RSLref = max(155, (RSLmax - RSLmin) * Factor_RSL);
 #Funcionamiento
 # Muestreo
 Se toman muestras a 100[Hz].
