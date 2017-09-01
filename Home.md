@@ -7,7 +7,11 @@
 ### Proyecto
 ### Dispositivo
 
-## Algoritmo Central
+## Programa
+El programa se puede organizar en una rutina de configuración inicial y en eventos.
+### Configuración inicial 
+Esta configuración ocurre al energizar el dispositivo y ocurre solo una vez.
+1. **Configuración del Wifi**: Al iniciar el programa verifica que el dispositivo tenga SSID y PASWORD de la red guardada. Si esta guardada se conecta y continúa, si no está guardada levanta un punto de acceso con nombre TestXXX (XXX = número del chip) y servidor web para la configuración del wifi.
 #Funcionamiento 
 
 # Muestreo
