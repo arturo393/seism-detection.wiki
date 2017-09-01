@@ -12,9 +12,10 @@ El programa se puede organizar en una rutina de configuración inicial y en even
 ### Configuración inicial 
 Esta configuración ocurre al energizar el dispositivo y ocurre solo una vez.
 
-**Configuración del Wifi**: Al iniciar el programa verifica que el dispositivo tenga SSID y PASWORD de la red guardada. Si esta guardada se conecta y continúa, si no está guardada levanta un punto de acceso con nombre TestXXX (XXX = número del chip) y servidor web para la configuración del wifi. Para configurar se ingresa a la dirección 192.168.4.1 en donde se indican los pasos a seguir. Más detalles de como configurar en los **Casos de uso**
+## Configuración del Wifi: Al iniciar el programa verifica que el dispositivo tenga SSID y PASWORD de la red guardada. Si esta guardada se conecta y continúa, si no está guardada levanta un punto de acceso con nombre TestXXX (XXX = número del chip) y servidor web para la configuración del wifi. Para configurar se ingresa a la dirección 192.168.4.1 en donde se indican los pasos a seguir. Más detalles de como configurar en los **Casos de uso**
 
-**Evento-Muestro**. El programa toma muestras en X-Y-Z del acelerómetro a 100[KHz]. Se almacenan 200 datos, es decir, una ventana de 2 segundos. Con estos 200 datos se calculan los valores ZICR.  
+## Evento-Muestro
+El programa toma muestras en X-Y-Z del acelerómetro a 100[KHz]. Se almacenan 200 datos, es decir, una ventana de 2 segundos. Con estos 200 datos se calculan los valores ZICR.  
 * Z de ZC, Zero-Crossing. Cuenta las veces que las muestras cruzan por cero.
 * I de IQR, Interquarquile Range. 
 * C de CAV, Cumulative Accelerator Vector. Es la suma acumulada del vector de aceleración.
@@ -22,6 +23,8 @@ Esta configuración ocurre al energizar el dispositivo y ocurre solo una vez.
 
 Estos parámetros se calculan cada vez que llega una nueva muestra, es decir, cada 10[ms].
 
+## Evento-Detección
+Una vez calculado los parámetros estos son comparados con una referencia. Existen dos tipos de referencia, discutidas en [Programación parametros ZIC en tiempo real (https://github.com/arturo393/seism-detection/issues/5)]
 #Funcionamiento 
 
 # Muestreo
