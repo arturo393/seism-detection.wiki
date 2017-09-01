@@ -24,11 +24,17 @@ El programa toma muestras en X-Y-Z del acelerómetro a 100[KHz]. Se almacenan 20
 Estos parámetros se calculan cada vez que llega una nueva muestra, es decir, cada 10[ms].
 
 ## Evento-Detección
-Una vez calculado los parámetros estos son comparados con una referencia. Existen dos tipos de referencia, discutidas en [Programación parametros ZIC en tiempo real] (https://github.com/arturo393/seism-detection/issues/5). Se utilizan parámetros fijos:
-`IQRref = 500; // [mg] integer
-CAVref = 1000; // [mg] integer
-RSLref = 300;  // 
-ZCref = 22;    // `  
+Una vez calculado los parámetros estos son comparados con una referencia. Existen dos tipos de referencia, discutidas en [Programación parametros ZIC en tiempo real] (https://github.com/arturo393/seism-detection/issues/5). 
+Se utilizan parámetros fijos:
+    IQRref = 500; // [mg] integer
+    CAVref = 1000; // [mg] integer
+    RSLref = 300;  // 
+    ZCref = 22;    // `  
+O bien parámetros móviles:
+    IQRref = max(300, (IQRmax - IQRmin) * Factor_IQR);
+    CAVref = max(500, (CAVmax - CAVmin) * Factor_CAV);
+    ZCref = float((ZCmax + ZCmin) / 2) - float((ZCmax - ZCmin) * Factor_ZC);
+    RSLref = max(155, (RSLmax - RSLmin) * Factor_RSL);
 #Funcionamiento 
 
 # Muestreo
