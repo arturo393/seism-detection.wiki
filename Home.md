@@ -11,12 +11,15 @@
 El programa se puede organizar en una rutina de configuración inicial y en eventos.
 ### Configuración inicial 
 Esta configuración ocurre al energizar el dispositivo y ocurre solo una vez.
+
 **Configuración del Wifi**: Al iniciar el programa verifica que el dispositivo tenga SSID y PASWORD de la red guardada. Si esta guardada se conecta y continúa, si no está guardada levanta un punto de acceso con nombre TestXXX (XXX = número del chip) y servidor web para la configuración del wifi. Para configurar se ingresa a la dirección 192.168.4.1 en donde se indican los pasos a seguir. Más detalles de como configurar en los **Casos de uso**
+
 **Evento-Muestro**. El programa toma muestras en X-Y-Z del acelerómetro a 100[KHz]. Se almacenan 200 datos, es decir, una ventana de 2 segundos. Con estos 200 datos se calculan los valores ZICR.  
 * Z de ZC, Zero-Crossing. Cuenta las veces que las muestras cruzan por cero.
 * I de IQR, Interquarquile Range. 
 * C de CAV, Cumulative Accelerator Vector. Es la suma acumulada del vector de aceleración.
 * R de RSL, Razon Short Long. Es la razón del CAV entre el promedio de las 25 ultimas muestras con el promedio de todas las muestras del vector. 
+
 Estos parámetros se calculan cada vez que llega una nueva muestra, es decir, cada 10[ms].
 
 #Funcionamiento 
