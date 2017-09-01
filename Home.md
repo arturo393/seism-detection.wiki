@@ -34,6 +34,8 @@ Otros costos asociados en la construcción que hay que considerar que se utiliza
 1. Cloroformo y pincel para sellar el acrílico.- $2.500 .
 2. Silicona para ajustar los pernos y conexiones.- $1.000
 3. Cinta doble contacto para pegar el dispositivo(opcional).- $3.000
+4. Soldadura.-
+5.- Cables.- 
 
 # Codigo de Luces
 El código de luces consta de las siguientes estapas: **Inicio del sistema**, **Funcionamiento normal**, **Inhibición**, **Detección** y **Reajuste de Wifi**. El dispositivo cuenta con 3 luces frontales: Azul, Verde y Azul/Rojo (dependiendo del dispositivo). Como muestra la figura.
