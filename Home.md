@@ -12,8 +12,10 @@ El programa se puede organizar en una rutina de configuración inicial y en even
 ### Configuración inicial 
 Esta configuración ocurre al energizar el dispositivo y ocurre solo una vez.
 
-## Configuración del Wifi: Al iniciar el programa verifica que el dispositivo tenga SSID y PASWORD de la red guardada. Si esta guardada se conecta y continúa, si no está guardada levanta un punto de acceso con nombre TestXXX (XXX = número del chip) y servidor web para la configuración del wifi. Para configurar se ingresa a la dirección 192.168.4.1 en donde se indican los pasos a seguir. Más detalles de como configurar en los **Casos de uso**
-
+1. **Wifi**.Al iniciar el programa verifica que el dispositivo tenga SSID y PASWORD de la red guardada. Si esta guardada se conecta y continúa, si no está guardada levanta un punto de acceso con nombre TestXXX (XXX = número del chip) y servidor web para la configuración del wifi. Para configurar se ingresa a la dirección 192.168.4.1 en donde se indican los pasos a seguir. Más detalles de como configurar en los **Casos de uso**
+2. **Hora y Fecha**. El programa se sincroniza con servidores [NTP](https://es.wikipedia.org/wiki/Network_Time_Protocol). Se configura para que vuelva a sincronizarse cada 1 hora.
+3. **Georeferencia**. Se utiliza Google Maps GeoLocation API a través de la librería [ESPWifiLocation](https://github.com/gmag11/ESPWifiLocation). 
+4. **Acelerómetro**. Se ajustan los valores de sensado para el acelerómetro a una presición de +/-2g y a 400 output data rate.
 ## Evento-Muestro
 El programa toma muestras en X-Y-Z del acelerómetro a 100[KHz]. Se almacenan 200 datos, es decir, una ventana de 2 segundos. Con estos 200 datos se calculan los valores ZICR.  
 * Z de ZC, Zero-Crossing. Cuenta las veces que las muestras cruzan por cero.
