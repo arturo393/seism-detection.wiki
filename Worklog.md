@@ -4,3 +4,7 @@ Se termina de programar el código de luces.
 
 # Viernes 31 de Agosto 2017
 Se arreglar parte del código. Se actualiza la página , la lista de tareas y el documento del proyecto.
+
+
+# Martes 5 de Septiembre 2017
+Se soldan 3 sensores. Falta poner los pernos y cerrar la caja con cloroformo.
