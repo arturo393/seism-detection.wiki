@@ -8,6 +8,13 @@
 ### Dispositivo
 
 ## Programa
+Las caraterísticas que tiene son:
+1. Se sincroniza con Particle cloud
+2. Se georeferencia con la api de google que utiliza el wifi y la potencia de las antenas más cercanas.
+3. Para estabilizar las mediciones tiene la opción de un filtro pasa altos o un offset que se calcula cada x minunos.
+4. Para la detección de sismmos se calculan 4 parámetros.
+5. Posibilidad de escoger tener referencias fijas o variables.
+ 
 El programa se puede organizar en una rutina de configuración inicial y en eventos.
 ### Configuración inicial 
 Esta configuración ocurre al energizar el dispositivo y ocurre solo una vez.
