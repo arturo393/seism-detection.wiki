@@ -48,6 +48,15 @@ O bien parámetros móviles:
     ZCref = float((ZCmax + ZCmin) / 2) - float((ZCmax - ZCmin) * Factor_ZC);
     RSLref = max(155, (RSLmax - RSLmin) * Factor_RSL);
 
+## Evento-ihibición
+El sitema tiene 2 situación donde inhibe el envío de datos al servidor.(1) El sensor deja de enviar dataos al servidor cuando detecta 5 eventos consecutivos dentro de una ventana de 15 (s), y cuando detecta 3 eventos consecutivos separados por 3(s) entre ellos en una ventana de 60 (s). El sensor queda inibido hasta el próximo próximo reinicio de variables.
+
+## Evento-Reinicio
+El sensor entra en este evento cada 10 minutos con el fin de asegurar el buen funcionamiento del sensor. Si al momento de entrar en Evento-Reinicio se encuentra en se encuentra en Evento-detección, el evento se retrasa otros 10 minutos. Se reinician las siguientes variables:
+1. Variables de estados.
+2. Contadores.
+3. Referencias, en caso que de que sean variables.
+
 #Funcionamiento
 # Muestreo
 Se toman muestras a 100[Hz].
