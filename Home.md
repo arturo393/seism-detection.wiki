@@ -1,13 +1,7 @@
 # Proyecto de detección temprana de Sismos
+Este documento intenta explicar el funcionamiento general del código de detección de sismos utilizando el hardware y software explicado en README.md del código. Este documento no prentede ser una versión final, solo es una documentación de los avances que se van logrando. A continuación una breve descripción del programa.
 
-## Resumen
-
-## Alcance
-
-### Proyecto
-### Dispositivo
-
-## Programa
+## Características del Algoritmo
 Las caraterísticas que tiene son:
 1. Se sincroniza con Particle cloud
 2. Se georeferencia con la api de google que utiliza el wifi y la potencia de las antenas más cercanas.
@@ -15,7 +9,8 @@ Las caraterísticas que tiene son:
 4. Para la detección de sismmos se calculan 4 parámetros.
 5. Posibilidad de escoger tener referencias fijas o variables.
  
-El programa se puede organizar en una rutina de configuración inicial y en eventos.
+El algopritmo se puede organizar en una rutina de configuración inicial y en eventos.
+
 ### Configuración inicial 
 Esta configuración ocurre al energizar el dispositivo y ocurre solo una vez.
 
