@@ -1,4 +1,4 @@
-# Proyecto de detección temprana de Sismos
+# Proyecto de detección temprana de Sismos Versión 1
 Este documento intenta explicar el funcionamiento general del código de detección de sismos utilizando el hardware y software explicado en README.md del código. Este documento no prentede ser una versión final, solo es una documentación de los avances que se van logrando. A continuación una breve descripción del programa.
 
 ## Características del Algoritmo
@@ -76,3 +76,13 @@ Cuando el dispositivo ihnibe los avisos al servidor este enciende la luz Azul y 
 
 ## Reajuste de Wifi
 Cuando se entre en este modo,la luz Azul/Roja queda encendida todo el tiempo y la luz Verde con la Azul se encienden y bajan su intensidad cada 1 (s) durante 5(s) hasta apagarse completamente. Finalmente se encienden todas las luces indicando que esta listo para configurar el Wifi. Luego de configurado el Wifi comienza el Inicio del sistema.
+
+
+# Proyecto de detección temprana de Sismos Versión 2
+La razón de crear una versión 2 es la de cambiar la arquitectura de software para el monitoreo,desarrollo y control de versiones de los sensores. La migración fue utilizar el Photon de Particle para aprovechar todas las características del Particle Cloud para desarrollar una solución más segura y robusta.
+
+## Características
+- Sicronización del tiempo con el Particle Cloud
+- Google Maps Api a través del Particle Cloud para obtener la Georeferencia.
+- El análisis del los parametros de detección son los mismos que la versión 1.
+- Se agrega más luces con otras más indicaciones, además que las existentes de versión 1.
