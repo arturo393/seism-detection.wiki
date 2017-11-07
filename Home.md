@@ -86,3 +86,10 @@ La razón de crear una versión 2 es la de cambiar la arquitectura de software p
 - Google Maps Api a través del Particle Cloud para obtener la Georeferencia.
 - El análisis del los parametros de detección son los mismos que la versión 1.
 - Se agrega más luces con otras más indicaciones, además que las existentes de versión 1.
+
+
+## Por Implementar
+#Software
+- Cambiar variables referencias a través del cloud.
+- Leer las variables del sensor a través del cloud.
+- 
