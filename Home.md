@@ -98,3 +98,4 @@ La razón de crear una versión 2 es la de cambiar la arquitectura de software p
 - Cambiar variables referencias a través del cloud.
 - Leer las variables del sensor a través del cloud.
 - Modificar el tiempo de reset y de online a través del cloud.
+- Limpiar código.
