@@ -1,23 +1,22 @@
 # Proyecto de detección temprana de Sismos Versión 1
-Este documento intenta explicar el funcionamiento general del código de detección de sismos utilizando el hardware y software explicado en README.md del código. Este documento no prentede ser una versión final, solo es una documentación de los avances que se van logrando. A continuación una breve descripción del programa.
+Este documento intenta explicar el funcionamiento general del código de detección de sismos utilizando el hardware y software. Este documento no prentede ser una versión final, solo es una documentación de los avances que se van logrando. A continuación una breve descripción del programa.
 
 ## Características del Algoritmo
-Las caraterísticas que tiene son:
-1. Se sincroniza con Particle cloud
-2. Se georeferencia con la api de google que utiliza el wifi y la potencia de las antenas más cercanas.
-3. Para estabilizar las mediciones tiene la opción de un filtro pasa altos o un offset que se calcula cada x minunos.
-4. Para la detección de sismmos se calculan 4 parámetros.
-5. Posibilidad de escoger tener referencias fijas o variables.
+Una breve descripción de las características generales del sensor.
+1. Se georeferencia con la api de google que utiliza el wifi y la potencia de las antenas más cercanas.
+2. Para estabilizar las mediciones tiene la opción de un filtro pasa altos en 
+3. Para la detección de sismmos se calculan 4 parámetros.
+4. Posibilidad de escoger tener referencias fijas o variables.
  
-El algopritmo se puede organizar en una rutina de configuración inicial y en eventos.
+El algoritmo se puede organizar en una rutina de configuración inicial y en eventos.
 
 ### Configuración inicial 
 Esta configuración ocurre al energizar el dispositivo y ocurre solo una vez.
 
-1. **Wifi**.Al iniciar el programa verifica que el dispositivo tenga SSID y PASWORD de la red guardada. Si esta guardada se conecta y continúa, si no está guardada levanta un punto de acceso con nombre TestXXX (XXX = número del chip) y servidor web para la configuración del wifi. Para configurar se ingresa a la dirección 192.168.4.1 en donde se indican los pasos a seguir. Más detalles de como configurar en los **Casos de uso**
-2. **Hora y Fecha**. El programa se sincroniza con servidores [NTP](https://es.wikipedia.org/wiki/Network_Time_Protocol). Se configura para que vuelva a sincronizarse cada 1 hora.
-3. **Georeferencia**. Se utiliza Google Maps GeoLocation API a través de la librería [ESPWifiLocation](https://github.com/gmag11/ESPWifiLocation). 
-4. **Acelerómetro**. Se ajustan los valores de sensado para el acelerómetro a una presición de +/-2g y a 400 output data rate.
+1. **Wifi**.Al iniciar el programa verifica que el dispositivo tenga SSID y PASWORD de la red guardada. Si esta guardada se conecta y continúa, si no está guardada levanta un punto de acceso con nombre TestXXX (XXX = número del chip) y servidor web para la configuración del wifi. Para configurar se ingresa a la dirección 192.168.4.1 en donde se indican los pasos a seguir. Más detalles de como configurar en el documento de configuración.
+2. **Hora y Fecha**. El programa se sincroniza con servidores [NTP](https://es.wikipedia.org/wiki/Network_Time_Protocol). La sincronización ocurre cada 1 hora.
+3. **Georeferencia**. Se utiliza Google Maps GeoLocation API para obtener la posición del sensor.
+4. **Acelerómetro**. Se ajustan los valores de sensado para el acelerómetro a una presición de +/-2g y a 400 hz output data rate.
 
 ## Evento-Muestro
 El programa toma muestras en X-Y-Z del acelerómetro a 100[KHz]. Se almacenan 200 datos, es decir, una ventana de 2 segundos. Con estos 200 datos se calculan los valores ZICR.  
