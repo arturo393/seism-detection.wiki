@@ -7,7 +7,8 @@ Una breve descripción de las características generales del sensor.
 2. Para estabilizar las mediciones tiene la opción de un filtro pasa altos en 
 3. Para la detección de sismmos se calculan 4 parámetros.
 4. Posibilidad de escoger tener referencias fijas o variables.
- 
+
+## Funciomnamiento
 El algoritmo se puede organizar en una rutina de configuración inicial y en eventos.
 
 ### Configuración inicial 
@@ -85,12 +86,16 @@ La razón de crear una versión 2 es la de cambiar la arquitectura de software p
 - Google Maps Api a través del Particle Cloud para obtener la Georeferencia.
 - El análisis del los parametros de detección son los mismos que la versión 1.
 - Se agrega más luces con otras más indicaciones, además que las existentes de versión 1.
-- Cambio de parámetros a través de Cloud.
+- Cambio de parámetros ZIRC a través de Cloud.
 
+## Funcionamiento
+
+## Consideraciones
+- Se demora 10 [ms] en enviar el dato debido a que tiene que calcular los parámetros y luego enviarlos. En calcular se demora 6[ms].
 ## Revisar
 - Tiempo de POST al servidor.
 - 100 muestras por segundo.
-- 
+
 
 ## Por Implementar
 #Software
@@ -98,3 +103,5 @@ La razón de crear una versión 2 es la de cambiar la arquitectura de software p
 - Leer las variables del sensor a través del cloud.
 - Modificar el tiempo de reset y de online a través del cloud.
 - Limpiar código.
+- Programar un softAP de prosismic.
+- Documentación del código
