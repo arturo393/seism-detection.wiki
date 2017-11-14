@@ -81,20 +81,24 @@ Cuando se entre en este modo,la luz Azul/Roja queda encendida todo el tiempo y l
 La razón de crear una versión 2 es la de cambiar la arquitectura de software para el monitoreo,desarrollo y control de versiones de los sensores. La migración fue utilizar el Photon de Particle para aprovechar todas las características del Particle Cloud para desarrollar una solución más segura y robusta.
 
 ## Características
-- Sicronización del tiempo con el Particle Cloud
+- Sicronización del tiempo con el Particle Cloud.
 - Google Maps Api a través del Particle Cloud para obtener la Georeferencia.
-- El análisis del los parametros de detección son los mismos que la versión 1.
-- Se agrega más luces con otras más indicaciones, además que las existentes de versión 1.
+- Paramétros de detección de sismos ZIRC.(El mismo de la versión 1).
+- Código de luces LED para indicar estados del sensor.
 - Cambio de parámetros ZIRC a través de Cloud.
-- 
+- Cambio de paráemtros de tiempo de reinicio y estado del sensor a través del Cloud.
+- Funciones de ihibición contra eventos indeseados.
+- Lectura de parámetros ZIRC a través del Cloud.
+- Actualizar el firmware a todos los dispositivos conectados a través del Cloud.
+- Monitoreo del estado de cada sensor a través del Cloud.
 
-## Funcionamiento
 
 ## Consideraciones
 - Se demora 10 [ms] en enviar el dato debido a que tiene que calcular los parámetros y luego enviarlos. En calcular se demora 6[ms].
 ## Revisar
 - Tiempo de POST al servidor.
 - 100 muestras por segundo.
+- Se demora 0.2 segundos en conectarse al servidor.
 
 
 ## Por Implementar
