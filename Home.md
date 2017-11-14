@@ -91,7 +91,12 @@ La razón de crear una versión 2 es la de cambiar la arquitectura de software p
 - Lectura de parámetros ZIRC a través del Cloud.
 - Actualizar el firmware a todos los dispositivos conectados a través del Cloud.
 - Monitoreo del estado de cada sensor a través del Cloud.
+- Filtro pasa altos en con frecuancia de corte en 2[hz] para quitar el offset de las mediciones.
 
+## Funcionamiento
+El código se puede clasificar en Configuración Inicial , Eventos.
+
+En la configuraucón 
 
 ## Consideraciones
 - Se demora 10 [ms] en enviar el dato debido a que tiene que calcular los parámetros y luego enviarlos. En calcular se demora 6[ms].
