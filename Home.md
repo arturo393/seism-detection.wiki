@@ -109,3 +109,4 @@ La razón de crear una versión 2 es la de cambiar la arquitectura de software p
 - Limpiar código.
 - Programar un softAP de prosismic.
 - Documentación del código
+- Mejorar los parámetros de detección variables y fijos.
