@@ -17,17 +17,34 @@ Una vez terminada la configuración del sensor, este estará con una luz Cian pa
 
 # Rutinas
 Las rutinas más de mayor relevanacia para entender el funcionamiento del sensor son **Muestreo**, **Cálcula de Parámetros**, **Detección**, **Inhibición** y **Sincronización**. A continuación se hace una descripción de cada una de las rutinas.
+
 ## Muestreo
 - Se toman muestras de la aceleración en los ejes X-Y-Z a 100 [Hz] con una sensibilidad de +-2[mg].
 - Se utiliza una filtro pasa altos en 2 [Hz] para que las mediciones sean independientes de la orientación del sensor.
+
 ## Calculo de Parámetros
+- Los parámeros se calculan con cada nueva muestra.
 - Se analizan 200 datos, es decir, 2 (s) previos para determinar si un movimiento corresponde a un sismo.
-- Se calculan 4 parámetros: R
+- Con los 200 datos se calculan 4 parámetros: Cruces por Cero (ZC), Rango intercuartílico (RSL), Aceleración neta acumulada (CAV) y la Razón Promedio (RSL). Para más detalles revisar el documento de Cálculo de Parámetros.
+
 ## Detección
+- Se puede establecer referencias variables o referencias fijas.
+- Las referencias variables se calculan cada vez que se entra en la rutina de reinicio.
+    IQRref = maxx(long(300), (IQRmax - IQRmin) * Factor_IQR);
+    CAVref = maxx(long(500), (CAVmax - CAVmin) * Factor_CAV);
+    ZCref = float((ZCmax + ZCmin) / 2) - float((ZCmax - ZCmin) * Factor_ZC);
+    RSLref = maxx(155, (RSLmax - RSLmin) * Factor_RSL);`
+- Las referencias fijas se ajustan una sola vez al comienzo, en el código, y pueden ser cambiadas a través del Cloud.
+    IQRref = 500;
+    CAVref = 1000;
+    RSLref = 300;
+    ZCref = 22;
+- Cuando los parámetros cumplen la condición según la referencia
+    if ((IQR > IQRref && CAV > CAVref)) 
 
 ## Inhibición
 
-## Sincronización
+## Reinicio
 
 
 # Código de Luces
