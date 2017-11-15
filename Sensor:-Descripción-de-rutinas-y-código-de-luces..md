@@ -2,7 +2,7 @@
 En este documento se describen las instrucciones para instalar un sensor, las rutinas de funcionamiento y el código de luces que permiten verificar el funcionamiento del sensor.  
 
 # Instalación
-* La posición del sensor idealmente debe ser tal que el logo de Q-Up! se pueda leer de derecha a izquiera y con el conector en la parte inferior.
+* La posición del sensor idealmente debe ser tal que el logo de Q-Up! se pueda leer de derecha a izquierda y con el conector en la parte inferior.
 * El sensor debe quedar fijo en la muralla a una altura máxima de 1 [m] del suelo y cerca de un enchufe que permita energizar el dispositivo. 
 * Para energizar el sensor conecte el transformador a la red eléctrica más cercana y el conector micro UBS en la parte inferior del sensor.
 * El sensor quedará a la espera de la Configuración.
@@ -21,8 +21,8 @@ Las rutinas más de mayor relevanacia para entender el funcionamiento del sensor
 - Se toman muestras de la aceleración en los ejes (X,Y,Z) a 100 [Hz] con una sensibilidad de +-2[mg].
 - Se utiliza una filtro pasa altos en 2 [Hz] para que las mediciones sean independientes de la orientación del sensor.
 
-## Calculo de Parámetros
-- Cada vez que se obtiene un nuevo dato los parámetros con calculados.
+## Cálculo de Parámetros
+- Cada vez que se obtiene un nuevo dato los parámetros son calculados.
 - Se analizan 200 datos, es decir 2 (s) previos, para determinar si un movimiento corresponde a un sismo.
 - Con los 200 datos se calculan 4 parámetros: Cruces por Cero (ZC), Rango intercuartílico (IQR), Aceleración neta acumulada (CAV) y la Razón Promedio (RSL). Para el detalle de las fórmulas revisar el documento de Cálculo de Parámetros.
 
@@ -65,17 +65,17 @@ Un ejemplo sería
 ```
 ## Inhibición
 Existen **3 casos** en donde sensor queda inhibido de enviar eventos de detección al servidor:
-1. Luego de enviar un evento queda inhibido por 1 (s) antes de poder enviar otro evento para envitar la satuación de la red y el servidor.
+1. Luego de enviar un evento queda inhibido por 1 (s) antes de poder enviar otro evento para evitar la saturación de la red y el servidor.
 2. Cuando se detectan 5 eventos consecutivos dentro de una ventana de 15 (s) queda inhibido hasta la rutina de Reinicio para evitar eventos de manipulación del sensor.
 3. Cuando detectan 3 eventos consecutivos separados al menos por 3 (s) entre ellos en una ventana de 60 (s) queda inhibido hasta la rutina de Reinicio para evitar eventos por sismos largos.
 
 ## Reinicio
-Para la estabilidad del sensor se ejecuta esta rutina cada **10 minutos**, esto se puede modificar a través del Cloud (ver documento Monitoreo y Configuración). En esta rutina se ejectua:
+Para la estabilidad del sensor se ejecuta esta rutina cada **10 minutos**, esto se puede modificar a través del Cloud (ver documento Monitoreo y Configuración). En esta rutina se ejecuta:
 - Cálculo de las referencias en caso de ser variables.
 - Se restablece la conexión con el servidor Prosismic para asegurar el envío de eventos.
 
 # Código de Luces
-El sensor posee 4 luces: 1 en la parte inferior de la tapa y 3 en el costado izuierdo. A continuación se decriben los colores y formas de luz que indican el estado en que está el sensor.
+El sensor posee 4 luces: 1 en la parte inferior de la tapa y 3 en el costado izquierdo. A continuación se describen los colores y formas de luz que indican el estado en que está el sensor.
 
 ### Inicio Correcto
 La secuencia de luces de un inicio correcto, una vez Configurado el sensor, es:
@@ -95,12 +95,12 @@ La secuencia de luces de un inicio correcto, una vez Configurado el sensor, es:
 * **Respirando Celeste**. Conectado al Cloud.
 * **Azul intermitente cada 0.5(s)**. A la espera de la Configuración Wifi.
 * **Verde intermitente cada 0.5(s)**. Conectandose al Wifi.
-* **Magenta intermiente**. Recibiendo un nuevo firmware.
+* **Magenta intermitente**. Recibiendo un nuevo firmware.
 
 ### Luz del costado
 * **Azul intermitente cada 1(s)**. Evento detectado y la luz dura un período de 7 minutos.
-* **Azul y Verde intermcambiado cada 1(s)**. Inhibido hasta el Reinicio.
-* **Verde intermiente rápidamente**. Ihibido por detección durante 1 segundo.
-* **Azul y Verde intermcaviado seguido de Luz roja**. En Reinicio calculando las referencias.
+* **Azul y Verde intercambiado cada 1(s)**. Inhibido hasta el Reinicio.
+* **Verde intermitente rápidamente**. Inhibido por detección durante 1 segundo.
+* **Azul y Verde intercabiado seguido de Luz roja**. En Reinicio calculando las referencias.
 * **Rojo**. Desconectado del servidor Prosimic.
 * **Rojo un parpadeo rápido**. Reconexión con el servidor Prosismic.
