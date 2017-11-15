@@ -13,7 +13,7 @@ Para que el sensor quede operativo se necesita que esté constantemente conectad
 2. Abrir la aplicación y crear una cuenta. En caso de tener cuenta, ingresar con el correo y la contraseña.
 3. Seleccionar el símbolo + para agregar un Photon y seguir las instrucciones que aparecen en la aplicación.
 
-Una vez terminada la configuración del sensor, este estará con una luz Cian parpadeando lo que indica que está conectado a la red Wifi y listo para comenzar a trabajar.
+Una vez terminada la configuración del sensor, este estará con REINICIOuna luz Cian parpadeando lo que indica que está conectado a la red Wifi y listo para comenzar a trabajar.
 
 # Rutinas
 Las rutinas más de mayor relevanacia para entender el funcionamiento del sensor son **Muestreo**, **Cálcula de Parámetros**, **Detección**, **Inhibición** y **Sincronización**. A continuación se hace una descripción de cada una de las rutinas.
@@ -63,6 +63,25 @@ Para la estabilidad del sensor se ejecuta esta rutina cada **10 minutos**, esto 
 - Se restablece la conexión con el servidor Prosismic para asegurar el envío de eventos.
 
 # Código de Luces
+Se decriben los colores y formas de luz que indican en el estado que está el sensor.
+Luz inferior
+**Respirando Celeste**. Conectado al Cloud.
+**Azul intermitente cada 0.5 (s)**. A la espera de la configuración Wifi.
+**Verde intermitente cada 0.5 (s)**. Conectandose al Wifi.
+**Magenta intermiente**. Recibiendo un nuevo firmware.
+Luz del costado
+**
+
+White pulse: Start-up (happens when the Photon is first powered on or when it's reset)
+Flashing blue: Listening Mode, waiting for Wi-Fi credentials
+Flashing green: Connecting to Wi-Fi network
+Flashing cyan: Connecting to Particle Cloud. Connected to the network, but not necessarily the internet yet.
+High-speed flashing cyan: Particle Cloud handshake
+Breathing cyan: Connected to Particle Cloud
+Flashing magenta: Receiving new firmware update over-the-air (OTA)
+Breathing magenta Safe mode, connected to Particle Cloud but user firmware not running
+
+
 
 
 # Monitoreo y Configuración
