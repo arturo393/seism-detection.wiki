@@ -13,7 +13,7 @@ Para que el sensor quede operativo se necesita que esté constantemente conectad
 2. Abrir la aplicación y crear una cuenta. En caso de tener cuenta, ingresar con el correo y la contraseña.
 3. Seleccionar el **símbolo +** para agregar un **Photon** y seguir las instrucciones que aparecen en la aplicación.
 
-Si el sensor viene con el firmware de fábrica, este comenzará a funcionar de inmediato. De lo contrario, si el sensor está configurado en el Cloud, se cargará automáticamente la última versión del firmware que esté en el Cloud(ver documento Monitoreo y Configuración para más detalles.).
+Si el sensor viene con el firmware de fábrica, este comenzará a funcionar de inmediato. De lo contrario, si el sensor está configurado en el Cloud, se cargará automáticamente la última versión del firmware que esté en el Cloud (ver documento Monitoreo y Configuración para más detalles.).
 # Rutinas
 Las rutinas más de mayor relevanacia para entender el funcionamiento del sensor son: **Muestreo**, **Cálculo de Parámetros**, **Detección**, **Inhibición** y **Reinicio**. A continuación se hace una descripción de cada una.
 
@@ -50,7 +50,7 @@ if ((IQR > IQRref && CAV > CAVref))
 * El **tiempo** en formato Unix.
 * Los **milisegundos** del tiempo.
 * La **aceleración neta máxima** de los 2(s).
-* Un **identificador** con el **tipo de referencia**que se uso.
+* Un **identificador** con el **tipo de referencia** que se uso.
 * La referencia ZC
 * La referencia IQR
 * La referencia CAV
@@ -65,12 +65,12 @@ Un ejemplo sería
 ```
 ## Inhibición
 Existen **3 casos** en donde sensor queda inhibido de enviar eventos de detección al servidor:
-1. Luego de enviar un evento queda inhibido por 1 (s) antes de poder enviar otro evento para enviar satuación de la red y el servidor.
+1. Luego de enviar un evento queda inhibido por 1 (s) antes de poder enviar otro evento para envitar la satuación de la red y el servidor.
 2. Cuando se detectan 5 eventos consecutivos dentro de una ventana de 15 (s) queda inhibido hasta la rutina de Reinicio para evitar eventos de manipulación del sensor.
-3. Cuando detectan 3 eventos consecutivos separados al menos por 3(s) entre ellos en una ventana de 60 (s) queda inhibido hasta la rutina de Reinicio para evitar eventos por sismos largos.
+3. Cuando detectan 3 eventos consecutivos separados al menos por 3 (s) entre ellos en una ventana de 60 (s) queda inhibido hasta la rutina de Reinicio para evitar eventos por sismos largos.
 
 ## Reinicio
-Para la estabilidad del sensor se ejecuta esta rutina cada **10 minutos**, esto se puede modificar a través del Cloud(ver documento Monitoreo y Configuración). En esta rutina se ejectua:
+Para la estabilidad del sensor se ejecuta esta rutina cada **10 minutos**, esto se puede modificar a través del Cloud (ver documento Monitoreo y Configuración). En esta rutina se ejectua:
 - Cálculo de las referencias en caso de ser variables.
 - Se restablece la conexión con el servidor Prosismic para asegurar el envío de eventos.
 
@@ -103,4 +103,4 @@ La secuencia de luces de un inicio correcto, una vez Configurado el sensor, es:
 * **Verde intermiente rápidamente**. Ihibido por detección durante 1 segundo.
 * **Azul y Verde intermcaviado seguido de Luz roja**. En Reinicio calculando las referencias.
 * **Rojo**. Desconectado del servidor Prosimic.
-* **Rojo parpadeo rápido**. Reconexión con el servidor Prosismic.
+* **Rojo un parpadeo rápido**. Reconexión con el servidor Prosismic.
