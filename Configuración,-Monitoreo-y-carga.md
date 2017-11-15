@@ -10,4 +10,6 @@ Entrar a la consola de Particle específicamente en [Consola](https://console.pa
 - Avisa su estado de conectado cada cierto tiempo que puede ser modificado.
 - Modificar las referencias de detección ZIRC, el tiempo de aviso de estado y el tiempo de reinicio del sensor (para saber que hace en el reinicio ver documento descripción.
 - Revisar las referencias de detección ZIRC actualmente configurados.
-- Ajustar la detección a referencias fijas o variables.  
+- Ajustar la detección a referencias fijas o variables.
+
+Más detalles de lo que se puede hacer con la consola revisar la documentación de Particle en la [Documentación de la Consola](https://docs.particle.io/guide/tools-and-features/console/).
