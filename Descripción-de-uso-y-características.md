@@ -64,13 +64,21 @@ Para la estabilidad del sensor se ejecuta esta rutina cada **10 minutos**, esto 
 
 # Código de Luces
 Se decriben los colores y formas de luz que indican en el estado que está el sensor.
-Luz inferior
-**Respirando Celeste**. Conectado al Cloud.
-**Azul intermitente cada 0.5 (s)**. A la espera de la configuración Wifi.
-**Verde intermitente cada 0.5 (s)**. Conectandose al Wifi.
-**Magenta intermiente**. Recibiendo un nuevo firmware.
-Luz del costado
-**
+### Luz inferior
+
+* **Respirando Celeste**. Conectado al Cloud.
+* **Azul intermitente cada 0.5(s)**. A la espera de la configuración Wifi.
+* **Verde intermitente cada 0.5(s)**. Conectandose al Wifi.
+* **Magenta intermiente**. Recibiendo un nuevo firmware.
+
+### Luz del costado
+* **Azul intermitente cada 1(s)**. Evento detectado. La luz dura 15 minutos.
+* **Azul y Verde Intermitente cada 1(s)**. Inhibido hasta el Reinicio.
+* **Verde intermiente rápidamente**. Ihibido por detección durante 1 segundo.
+* **Azul y Verde Intermitente seguido de Luz roja**. En Reinicio calculando las referencias.
+* **Rojo**. Se conectado con el servidor Prosismic.  
+
+
 
 White pulse: Start-up (happens when the Photon is first powered on or when it's reset)
 Flashing blue: Listening Mode, waiting for Wi-Fi credentials
