@@ -76,13 +76,19 @@ Para la estabilidad del sensor se ejecuta esta rutina cada **10 minutos**, esto 
 
 # Código de Luces
 El sensor posee 4 luces: 1 en la parte inferior de la tapa y 3 en el costado izuierdo. A continuación se decriben los colores y formas de luz que indican el estado en que está el sensor.
-###Inicio Correcto
+
+### Inicio Correcto
 La secuencia de luces de un inicio correcto, una vez Configurado el sensor, es:
 1. Verde y Roja durante 2(s).
 2. Azul durante 2(s).
 3. Verde durante (2).
 4. Azul parpadeo rápido.
 5. Verde durante 2(s). 
+6. Azul 1(s).
+7. Verde 1(s).
+8. Azul 1(s).
+9. Rojo 1(s).
+10. Las luces del costado se apagan.
 
 ### Luz inferior
 
