@@ -30,12 +30,10 @@ Las rutinas más de mayor relevanacia para entender el funcionamiento del sensor
 ## Detección
 - Se puede establecer referencias variables o referencias fijas.
 - Las referencias variables se calculan cada vez que se entra en la rutina de reinicio.
-
-    IQRref = maxx(long(300), (IQRmax - IQRmin) * Factor_IQR);
-    CAVref = maxx(long(500), (CAVmax - CAVmin) * Factor_CAV);
+    IQRref = max(300, (IQRmax - IQRmin) * Factor_IQR);
+    CAVref = max(500, (CAVmax - CAVmin) * Factor_CAV);
     ZCref = float((ZCmax + ZCmin) / 2) - float((ZCmax - ZCmin) * Factor_ZC);
-    RSLref = maxx(155, (RSLmax - RSLmin) * Factor_RSL);
-
+    RSLref = max(155, (RSLmax - RSLmin) * Factor_RSL);
 - Las referencias fijas se ajustan una sola vez al comienzo, en el código, y pueden ser cambiadas a través del Cloud.
 
     IQRref = 500;
