@@ -76,24 +76,5 @@ Se decriben los colores y formas de luz que indican en el estado que está el se
 * **Azul y Verde Intermitente cada 1(s)**. Inhibido hasta el Reinicio.
 * **Verde intermiente rápidamente**. Ihibido por detección durante 1 segundo.
 * **Azul y Verde Intermitente seguido de Luz roja**. En Reinicio calculando las referencias.
-* **Rojo**. Se conectado con el servidor Prosismic.  
-
-
-
-White pulse: Start-up (happens when the Photon is first powered on or when it's reset)
-Flashing blue: Listening Mode, waiting for Wi-Fi credentials
-Flashing green: Connecting to Wi-Fi network
-Flashing cyan: Connecting to Particle Cloud. Connected to the network, but not necessarily the internet yet.
-High-speed flashing cyan: Particle Cloud handshake
-Breathing cyan: Connected to Particle Cloud
-Flashing magenta: Receiving new firmware update over-the-air (OTA)
-Breathing magenta Safe mode, connected to Particle Cloud but user firmware not running
-
-
-
-
-# Monitoreo y Configuración
-## En caso de error
-# Consideraciones
-# Por Implementar
-# Palabras Finales
+* **Rojo**. Conectado con servidor Prosimic.
+* **Rojo un parpadeo rápido**. Reconexión con el servidor Prosismic.  
