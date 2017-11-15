@@ -19,7 +19,7 @@ Una vez terminada la configuración del sensor, este estará con una luz Cian pa
 Las rutinas más de mayor relevanacia para entender el funcionamiento del sensor son **Muestreo**, **Cálcula de Parámetros**, **Detección**, **Inhibición** y **Sincronización**. A continuación se hace una descripción de cada una de las rutinas.
 
 ## Muestreo
-- Se toman muestras de la aceleración en los ejes X-Y-Z a 100 [Hz] con una sensibilidad de +-2[mg].
+- Se toman muestras de la aceleración en los ejes (X,Y,Z) a 100 [Hz] con una sensibilidad de +-2[mg].
 - Se utiliza una filtro pasa altos en 2 [Hz] para que las mediciones sean independientes de la orientación del sensor.
 
 ## Calculo de Parámetros
@@ -30,24 +30,37 @@ Las rutinas más de mayor relevanacia para entender el funcionamiento del sensor
 ## Detección
 - Se puede establecer referencias variables o referencias fijas.
 - Las referencias variables se calculan cada vez que se entra en la rutina de reinicio.
-    IQRref = max(300, (IQRmax - IQRmin) * Factor_IQR);
-    CAVref = max(500, (CAVmax - CAVmin) * Factor_CAV);
-    ZCref = float((ZCmax + ZCmin) / 2) - float((ZCmax - ZCmin) * Factor_ZC);
-    RSLref = max(155, (RSLmax - RSLmin) * Factor_RSL);
+```c++
+IQRref = max(300, (IQRmax - IQRmin) * Factor_IQR);
+CAVref = max(500, (CAVmax - CAVmin) * Factor_CAV);
+ZCref = float((ZCmax + ZCmin) / 2) - float((ZCmax - ZCmin) * Factor_ZC);
+RSLref = max(155, (RSLmax - RSLmin) * Factor_RSL);
+```
 - Las referencias fijas se ajustan una sola vez al comienzo, en el código, y pueden ser cambiadas a través del Cloud.
-
-    IQRref = 500;
-    CAVref = 1000;
-    RSLref = 300;
-    ZCref = 22;
-
-- Cuando los parámetros cumplen la condición según la referencia
-    if ((IQR > IQRref && CAV > CAVref)) 
-
+```c++
+IQRref = 500;
+CAVref = 1000;
+RSLref = 300;
+ZCref = 22;
+```
+- Cuando los parámetros cumplen la condición según la referencia  se notifica como sismo al servidor.
+```c++
+if ((IQR > IQRref && CAV > CAVref)) 
+```
+- La información de sismo contiene los siguientes campos: un identificador, hora en formato unix, los milisegundos del tiempo, la aceleración neta máxima de los 2(s), id con el tipo de referencia que se uso, ZCref, IQRref, CAVref, parámetro ZC, parámetro IQR, parámetro CAV, latitud y longitud. Un ejemplo sería  
+```c++
+23002a000651353530373132;1510057616;572;7258;3;22;500;1000;213;688;1003;-33.026890;-71.562660
+```
 ## Inhibición
+Evisten 3 casos en donde sensor queda inhibido de enviar eventos de sismos al servidor:
+1. Luego de enviar un evento queda inhibido por 1 (s) antes de poder enviar otro evento.
+2. Cuando se detectan 5 eventos consecutivos dentro de una ventana de 15 (s) queda inhibido hasta la rutina de Reinicio
+3. Cuando detectan 3 eventos consecutivos separados al menos por 3(s) entre ellos en una ventana de 60 (s) queda inhibido hasta la rutina de Reinicio.
 
 ## Reinicio
-
+Para la estabilidad del sensor se ejecuta esta rutina cada **10 minutos**, esto se puede modificar a través del Cloud. En esta rutina se ejectuan:
+- Calculo de las referencias en caso de que sean variables.
+- Se restablece la conexión con el servidor Prosismic para asegurar el envío de eventos.
 
 # Código de Luces
 
