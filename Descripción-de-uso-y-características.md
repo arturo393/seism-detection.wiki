@@ -1,5 +1,6 @@
 # Introducción
-En este documento se indican y describen las instrucciones para instalar un sensor, verificar su funcionamiento y rutinas
+En este documento se indican y describen las instrucciones para instalar un sensor y verificar su funcionamiento
+a través del código de luces y del servidor.  
 # Instalación
 El sensor debe queda fijo en la muralla máximo a un metro de altura del suelo y cerca de un enchufe que permita energizar el dispositivo. Puede ser fijado con:
 - Tornillos de 3 mm en caso de ser madera.
