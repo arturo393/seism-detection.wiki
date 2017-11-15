@@ -96,8 +96,6 @@ La razón de crear una versión 2 es la de cambiar la arquitectura de software p
 ## Funcionamiento
 El código se puede clasificar en Configuración Inicial , Eventos.
 
-En la configuraucón 
-
 ## Consideraciones
 - Se demora 10 [ms] en enviar el dato debido a que tiene que calcular los parámetros y luego enviarlos. En calcular se demora 6[ms].
 ## Revisar
