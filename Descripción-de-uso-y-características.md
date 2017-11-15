@@ -15,14 +15,23 @@ Para que el sensor quede operativo se necesita que esté constantemente conectad
 
 Una vez terminada la configuración del sensor, este estará con una luz Cian parpadeando lo que indica que está conectado a la red Wifi y listo para comenzar a trabajar.
 
+# Rutinas
+Las rutinas más de mayor relevanacia para entender el funcionamiento del sensor son **Muestreo**, **Cálcula de Parámetros**, **Detección**, **Inhibición** y **Sincronización**. A continuación se hace una descripción de cada una de las rutinas.
+## Muestreo
+- Se toman muestras de la aceleración en los ejes X-Y-Z a 100 [Hz] con una sensibilidad de +-2[mg].
+- Se utiliza una filtro pasa altos en 2 [Hz] para que las mediciones sean independientes de la orientación del sensor.
+## Calculo de Parámetros
+- Se analizan 200 datos, es decir, 2 (s) previos para determinar si un movimiento corresponde a un sismo.
+- Se calculan 4 parámetros: R
+## Detección
+
+## Inhibición
+
+## Sincronización
+
+
 # Código de Luces
 
-# Rutinas
-## Muestreo
-## Calculo de Parámetros
-## Detección
-## Inhibición
-## Sincronización
 
 # Monitoreo y Configuración
 ## En caso de error
